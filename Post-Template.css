@@ -1,0 +1,317 @@
+.u-section-1 .u-sheet-1 {
+  min-height: 835px;
+}
+
+.u-section-1 .u-post-details-1 {
+  min-height: 725px;
+  margin-top: 60px;
+  margin-bottom: -10px;
+}
+
+.u-section-1 .u-container-layout-1 {
+  padding: 30px 0;
+}
+
+.u-section-1 .u-image-1 {
+  height: 486px;
+  margin-top: 12px;
+  margin-bottom: 0;
+}
+
+.u-section-1 .u-text-1 {
+  font-family: Minecraft;
+  width: 555px;
+  margin: 50px auto 0;
+}
+
+.u-section-1 .u-text-2 {
+  font-family: Minecraft;
+  font-size: 1.5rem;
+  width: 458px;
+  margin: 15px auto 0;
+}
+
+@media (max-width: 991px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 782px;
+  }
+
+  .u-section-1 .u-post-details-1 {
+    margin-bottom: 60px;
+  }
+
+  .u-section-1 .u-container-layout-1 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .u-section-1 .u-image-1 {
+    height: 423px;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 722px;
+  }
+
+  .u-section-1 .u-image-1 {
+    height: 354px;
+    margin-top: 9px;
+  }
+
+  .u-section-1 .u-text-1 {
+    width: 540px;
+  }
+
+  .u-section-1 .u-text-2 {
+    font-size: 1.3333333333333333rem;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-1 .u-sheet-1 {
+    min-height: 656px;
+  }
+
+  .u-section-1 .u-image-1 {
+    height: 275px;
+  }
+
+  .u-section-1 .u-text-1 {
+    width: 340px;
+  }
+
+  .u-section-1 .u-text-2 {
+    width: 340px;
+  }
+} .u-section-2 {
+  background-image: none;
+}
+
+.u-section-2 .u-sheet-1 {
+  min-height: 237px;
+}
+
+.u-section-2 .u-layout-wrap-1 {
+  width: 1140px;
+  margin: 51px auto 11px -30px;
+}
+
+.u-section-2 .u-layout-cell-1 {
+  min-height: 176px;
+}
+
+.u-section-2 .u-container-layout-1 {
+  padding: 20px 0;
+}
+
+.u-section-2 .u-btn-1 {
+  --radius: 0px;
+  --top-left-radius: 0px;
+  --top-right-radius: 0px;
+  --bottom-right-radius: 0px;
+  --bottom-left-radius: 0px;
+  background-image: none;
+  font-size: 1.875rem;
+  margin: 9px 153px 0 auto;
+  padding: 0;
+}
+
+.u-section-2 .u-text-1 {
+  font-size: 1.875rem;
+  margin: 30px 106px -9px 131px;
+}
+
+.u-section-2 .u-layout-cell-2 {
+  min-height: 176px;
+}
+
+.u-section-2 .u-container-layout-2 {
+  padding: 0;
+}
+
+.u-section-2 .u-text-2 {
+  font-family: Minecraft;
+  font-size: 2.25rem;
+  margin: -20px auto 0 -87px;
+}
+
+.u-section-2 .u-social-icons-1 {
+  height: 76px;
+  width: 433px;
+  min-width: 120px;
+  margin: 31px 50px 0 auto;
+}
+
+.u-section-2 .u-icon-3 {
+  color: rgb(59, 89, 152) !important;
+}
+
+.u-section-2 .u-icon-4 {
+  height: 48px;
+}
+
+.u-section-2 .u-icon-5 {
+  height: 100%;
+  color: rgb(197, 54, 164) !important;
+}
+
+.u-section-2 .u-icon-6 {
+  height: 100%;
+  color: rgb(0, 122, 185) !important;
+}
+
+.u-section-2 .u-icon-7 {
+  height: 100%;
+  color: rgb(203, 32, 39) !important;
+}
+
+@media (max-width: 1199px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 154px;
+  }
+
+  .u-section-2 .u-layout-wrap-1 {
+    width: 940px;
+    margin-top: 29px;
+    margin-bottom: -35px;
+    margin-left: 0;
+  }
+
+  .u-section-2 .u-layout-cell-1 {
+    min-height: 145px;
+  }
+
+  .u-section-2 .u-btn-1 {
+    margin-right: 53px;
+  }
+
+  .u-section-2 .u-text-1 {
+    margin-right: 56px;
+    margin-left: 81px;
+  }
+
+  .u-section-2 .u-layout-cell-2 {
+    min-height: 145px;
+  }
+
+  .u-section-2 .u-text-2 {
+    margin-top: 151px;
+  }
+
+  .u-section-2 .u-social-icons-1 {
+    margin-top: -140px;
+    margin-right: 37px;
+  }
+}
+
+@media (max-width: 991px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 160px;
+  }
+
+  .u-section-2 .u-layout-wrap-1 {
+    width: 720px;
+    margin-top: 24px;
+    margin-bottom: -34px;
+  }
+
+  .u-section-2 .u-layout-cell-1 {
+    min-height: 100px;
+  }
+
+  .u-section-2 .u-container-layout-1 {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .u-section-2 .u-btn-1 {
+    margin-right: 0;
+  }
+
+  .u-section-2 .u-text-1 {
+    margin-right: 1px;
+    margin-left: 26px;
+  }
+
+  .u-section-2 .u-layout-cell-2 {
+    min-height: 100px;
+  }
+
+  .u-section-2 .u-container-layout-2 {
+    padding: 0;
+  }
+
+  .u-section-2 .u-text-2 {
+    margin-top: 156px;
+  }
+
+  .u-section-2 .u-social-icons-1 {
+    width: 360px;
+    margin-top: -146px;
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 268px;
+  }
+
+  .u-section-2 .u-layout-wrap-1 {
+    width: 540px;
+    margin-top: -84px;
+  }
+
+  .u-section-2 .u-text-1 {
+    font-size: 1.6666666666666665rem;
+  }
+
+  .u-section-2 .u-text-2 {
+    margin-top: 264px;
+  }
+
+  .u-section-2 .u-social-icons-1 {
+    margin-top: -254px;
+  }
+}
+
+@media (max-width: 575px) {
+  .u-section-2 .u-sheet-1 {
+    min-height: 228px;
+  }
+
+  .u-section-2 .u-layout-wrap-1 {
+    width: 340px;
+    margin-top: -41px;
+    margin-bottom: -40px;
+  }
+
+  .u-section-2 .u-text-1 {
+    margin-right: 0;
+    margin-left: 0;
+  }
+
+  .u-section-2 .u-text-2 {
+    font-size: 1.875rem;
+    margin-top: 230px;
+  }
+
+  .u-section-2 .u-social-icons-1 {
+    width: 340px;
+    margin-top: -213px;
+  }
+}@font-face {
+  font-family: 'Minecraft';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/Minecraft.ttf);
+}
+/* page-custom-fonts */
+@font-face {
+  font-family: 'Minecraft';
+  font-style: normal;
+  font-weight: 400;
+  src: url(fonts/Minecraft.ttf);
+}
